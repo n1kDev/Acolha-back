@@ -32,7 +32,7 @@ import { gerarProtocolo } from "./src/DAO/utils/gerarProtocolos.js"
 import { listarSolicitacoes } from "./src/DAO/solicitacao/listarSolicitacoes.js";
 import { listarSolicitacoesEmpresa } from "./src/DAO/solicitacao/listarSolicitacoesEmpresa.js";
 
-import { autenticarToken } from "./src/DAO/middleware/Auth.js";
+import { autenticarToken } from "./src/DAO/middleware/auth.js";
 import gerarTokens from "./src/DAO/auth/gerarTokens.js";
 import gerarTokensEmpresas from "./src/DAO/auth/gerarTokensEmpresas.js";
 
